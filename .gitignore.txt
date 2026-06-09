@@ -1,0 +1,11 @@
+venv/
+.idea/
+.pytest_cache/
+__pycache__/
+reports/
+allure-results/
+allure-report/
+*.pyc
+trace.zip
+automation.log
+.env

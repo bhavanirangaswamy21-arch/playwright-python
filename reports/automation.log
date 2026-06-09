@@ -1,0 +1,34 @@
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:9 CLICK -> #add-to-cart-sauce-labs-backpack
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:9 CLICK -> #react-burger-menu-btn
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:9 CLICK -> #react-burger-menu-btn
+INFO     utils.logger:base_page.py:9 CLICK -> #logout_sidebar_link
+INFO     utils.logger:base_page.py:13 FILL -> #user-name = standard_user
+INFO     utils.logger:base_page.py:13 FILL -> #password = secret_sauce
+INFO     utils.logger:base_page.py:9 CLICK -> #login-button
+INFO     utils.logger:base_page.py:9 CLICK -> #add-to-cart-sauce-labs-backpack
+INFO     utils.logger:base_page.py:9 CLICK -> #react-burger-menu-btn
+INFO     utils.logger:base_page.py:9 CLICK -> #reset_sidebar_link
